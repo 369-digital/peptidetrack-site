@@ -1,4 +1,4 @@
-# PeptideTrack website
+# PeptiPlan website
 
 Standalone site for App Store **Privacy Policy** and **Support** URLs.
 
@@ -22,17 +22,17 @@ Open http://localhost:8080
 # from website/
 git init
 git add .
-git commit -m "Add PeptideTrack privacy and support site"
+git commit -m "Add PeptiPlan privacy and support site"
 # create + push (example)
-gh repo create 369-digital/peptidetrack-site --public --source=. --remote=origin --push
+gh repo create 369-digital/peptiplan-site --public --source=. --remote=origin --push
 # then: Settings → Pages → Deploy from branch main / root
 ```
 
 Live URLs will look like:
 
-- `https://369-digital.github.io/peptidetrack-site/`
-- `https://369-digital.github.io/peptidetrack-site/privacy/`
-- `https://369-digital.github.io/peptidetrack-site/support/`
+- `https://369-digital.github.io/peptiplan-site/`
+- `https://369-digital.github.io/peptiplan-site/privacy/`
+- `https://369-digital.github.io/peptiplan-site/support/`
 
 Use those two latter links in App Store Connect.
 
